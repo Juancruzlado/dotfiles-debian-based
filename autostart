@@ -1,0 +1,9 @@
+#!/bin/sh
+wal -R &
+feh --bg-fill ~/Wallpapers/wall.jpg &
+safeeyes &
+while true; do
+xsetroot -name "$(date)"
+sleep 10s
+done &
+dwm
